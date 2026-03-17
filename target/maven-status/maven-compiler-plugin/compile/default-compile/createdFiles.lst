@@ -1,0 +1,11 @@
+com\mycompany\poly_deck\Entidades\Terra$Color.class
+com\mycompany\poly_deck\Entidades\Jugador.class
+com\mycompany\poly_deck\Entidades\Carta.class
+com\mycompany\poly_deck\Entidades\Criatura.class
+com\mycompany\poly_deck\Poly_deck.class
+com\mycompany\poly_deck\Entidades\CostMana.class
+com\mycompany\poly_deck\Entidades\Encanteri.class
+com\mycompany\poly_deck\Entidades\Raresa.class
+com\mycompany\poly_deck\Entidades\Terra.class
+com\mycompany\poly_deck\Entidades\Mazo.class
+com\mycompany\poly_deck\modelo\Dao\GestorCartas.class

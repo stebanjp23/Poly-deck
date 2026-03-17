@@ -1,0 +1,16 @@
+#TIPUS | NOM | DESCRIPCIO | RARESA | COST_MANA | ATRIBUTS
+CRIATURA | Drac de Foc | Un drac majestuós | RARA | 0,0,2,0,0,4 | 5 | 5 | Drac | true
+CRIATURA | Cavaller de l'Alba | Protector del regne | COMUNA | 0,0,0,0,2,1 | 2 | 2 | Humà | false
+CRIATURA | Guerrer de la Selva | Coneix cada racó | COMUNA | 0,0,0,2,0,1 | 3 | 2 | Elf | false
+CRIATURA | Espectre de la Nit | Apareix amb la lluna | MITICA | 0,3,0,0,0,2 | 4 | 3 | Espectre | true
+CRIATURA | Cranc de Vidre | Closca transparent | INFREQÜENT | 2,0,0,0,0,2 | 1 | 5 | Cranc | false
+TERRA | Muntanya Volcànica | Muntanya que fumeja | COMUNA | VERMELL | true
+TERRA | Illa de Cristall | Aigües pures | COMUNA | BLAU | true
+TERRA | Pantà Corrupte | Aigües estancades | COMUNA | NEGRE | true
+TERRA | Bosc Ancestral | Arbres antics | COMUNA | VERD | true
+TERRA | Plana Daurada | Camps infinits | COMUNA | BLANC | true
+ENCANTERI | Bola de Foc | Explosió massiva | RARA | 0,0,1,0,0,2 | Global | false
+ENCANTERI | Contrahechizo | Anul·la la màgia | INFREQÜENT | 2,0,0,0,0,0 | Aura | true
+ENCANTERI | Creixement Gegant | Guanya força | COMUNA | 0,0,0,1,0,0 | Aura | true
+ENCANTERI | Judici Diví | Elimina amenaces | MITICA | 0,0,0,0,3,3 | Global | false
+ENCANTERI | Llum de Curació | Restaura la salut | COMUNA | 0,0,0,0,1,1 | Maledicció | true
